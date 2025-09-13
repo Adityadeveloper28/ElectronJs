@@ -1,12 +1,69 @@
-# React + Vite
+# Electron + Vite + React + Tailwind App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a modern desktop application boilerplate using:
 
-Currently, two official plugins are available:
+- **Electron** for cross-platform desktop apps
+- **Vite** for fast frontend development
+- **React** for UI
+- **Tailwind CSS** for styling
+- **react-icons** for iconography
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Folder Structure
 
-## Expanding the ESLint configuration
+```
+electron-vite-app/
+├── electron/           # Electron main & preload scripts
+│   ├── main.js
+│   └── preload.js
+├── public/             # Static assets
+│   └── vite.svg
+├── src/                # React source code
+│   ├── App.jsx         # Main React component
+│   ├── main.jsx        # React entry point
+│   ├── index.css       # Tailwind CSS entry
+│   └── assets/         # App images/icons
+├── package.json        # Project config & scripts
+├── vite.config.js      # Vite config
+├── eslint.config.js    # ESLint config
+└── README.md           # This file
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+1. **Install dependencies:**
+	```sh
+	npm install
+	```
+2. **Start the app in development mode:**
+	```sh
+	npm run dev
+	```
+	- This runs Vite and Electron together with hot reload.
+
+3. **Build for production:**
+	```sh
+	npm run build
+	```
+
+4. **Lint the code:**
+	```sh
+	npm run lint
+	```
+
+## Features
+
+- Modern React + Vite setup
+- Electron main/preload separation
+- Tailwind CSS utility classes
+- ESLint for code quality
+- React Icons for UI icons
+
+## Customization
+
+- Edit `src/App.jsx` to change the main UI
+- Add static files to `public/` or `src/assets/`
+- Update Electron logic in `electron/main.js` and `electron/preload.js`
+
+---
+
+**Author:** Aditya
