@@ -66,4 +66,4 @@ electron-vite-app/
 
 ---
 
-**Author:** Aditya
+
